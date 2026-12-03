@@ -316,6 +316,7 @@ ___
 * [Using Policy Tags in Google Cloud's BigQuery](https://cloud.google.com/bigquery/docs/best-practices-policy-tags) - Use policy tags to define access to your data, for example, when you use BigQuery column-level security.
 * [Adding a Tag-Based PII Policy in Cloudera](https://docs.cloudera.com/runtime/7.0.2/security-ranger-authorization/topics/security-ranger-tag-policy-add-pii.html) - How to add a PII tag-based policy. In this example, the author creates a tag-based policy for objects tagged "PII" in Atlas.
 * [BigQuery PII Classifier](https://github.com/GoogleCloudPlatform/bq-pii-classifier) - Google Cloud BigQuery PII Classifier is a solution to automate the process of discovering and tagging PII data across BigQuery tables and applying column-level access controls to restrict specific PII data types to certain users/groups.
+* [gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner) - Open-source scanner that classifies table columns containing Saudi and UAE personal data (National ID, Iqama, Emirates ID, IBAN, mobile) by validating check digits rather than trusting column names, as a first step of data classification under Saudi Arabia's Personal Data Protection Law (PDPL).
 
 ### Regulatory and Framework Resources
 ---
