@@ -336,6 +336,7 @@ ___
 * [De-Identifying Government Datasets: Techniques and Governance (NIST SP 800-188)](https://csrc.nist.gov/pubs/sp/800/188/final) - NIST Special Publication 800-188 describes the use of deidentification while still allowing for the production of meaningful statistical analysis for US federal agencies.
 * [Guidelines for Evaluating Differential Privacy Guarantees (NIST SP 800-226)](https://csrc.nist.gov/pubs/sp/800/226/ipd) - NIST Special Publication 800-226 is intended to help US federal agencies and practitioners of all backgrounds better understand how to evaluate promises made (and not made) when deploying differential privacy.
 * [OWASP AI Exchange](https://owaspai.org/) - Open-source guidance on AI security and privacy threats, controls, and best practices; formerly the OWASP AI Security and Privacy Guide.
+* [Nigeria NDPA 2023 and GAID 2025 Open Compliance Checklist and MCP Server](https://github.com/NijTeck/ndpa-gaid-2025-checklist) - Open-source MIT-licensed JSON dataset, zero-dependency Python CLI, and remote Model Context Protocol server implementing Nigeria NDPA 2023 72-hour WAT breach clocks and GAID 2025 Schedule 2 Compliance Audit Return checklists (maintained by Estreat Solutions Limited, https://estreat.ng/).
 
 ### Conferences
 ---
