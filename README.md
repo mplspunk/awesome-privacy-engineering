@@ -109,6 +109,7 @@
 * [xCompass](https://github.com/Comcast/xCompass) - A privacy threat modeling persona framework that developers can use to test and document privacy threats, and find edge cases of privacy harm (formerly named Models of Applied Privacy (MAP)).
 * [Privacy Adversarial Framework (PAF)](https://github.com/facebookresearch/privacy_adversarial_framework) - Developed by Facebook, the Privacy Adversarial Framework (PAF) is a knowledgebase of privacy-focused adversarial tactics and techniques that is heavily inspired by MITRE ATT&CK®.
 * [PANOPTIC™ Privacy Threat Model](https://ptmworkshop.gitlab.io/#/panoptic) - MITRE PANOPTIC™, the Pattern and Action Nomenclature Of Privacy Threats In Context, is a privacy threat taxonomy for breaking down and describing privacy attacks against individuals and groups of individuals.
+* [I ❤ PETs](https://i-love-pets.github.io/pet-compass/by-threat-model/) - A guide to choosing privacy-enhancing technologies based on adversaries, trust assumptions, and what a system can reveal.
 
 ### Machine Learning and Algorithmic Bias
 ---
