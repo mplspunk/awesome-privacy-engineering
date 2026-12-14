@@ -206,6 +206,7 @@ The potential for models to leak details from the data on which they’re traine
 ---
 * [AWS Serverless Tokenization](https://github.com/aws-samples/aws-serverless-tokenization) - Learn how to use Lambda Layers to develop a serverless tokenization solution in AWS.
 * [auto-data-tokenize](https://github.com/GoogleCloudPlatform/auto-data-tokenize) - This repo demonstrates a reference implementation of detecting and tokenizing sensitive structured data within Google Cloud Platform.
+* [QuorumProof Zero-Egress PII HMAC Tokenizer](https://quorumproof.com/tools/zero-egress-pii-hmac-tokenizer/) - Free browser-side HMAC-SHA256 PII tokenizer that scrambles and matches employee IDs across CSV exports locally in browser memory without uploading records.
 
 ### Secure Multi-Party Computation
 ---
