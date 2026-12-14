@@ -336,6 +336,7 @@ ___
 * [De-Identifying Government Datasets: Techniques and Governance (NIST SP 800-188)](https://csrc.nist.gov/pubs/sp/800/188/final) - NIST Special Publication 800-188 describes the use of deidentification while still allowing for the production of meaningful statistical analysis for US federal agencies.
 * [Guidelines for Evaluating Differential Privacy Guarantees (NIST SP 800-226)](https://csrc.nist.gov/pubs/sp/800/226/ipd) - NIST Special Publication 800-226 is intended to help US federal agencies and practitioners of all backgrounds better understand how to evaluate promises made (and not made) when deploying differential privacy.
 * [OWASP AI Exchange](https://owaspai.org/) - Open-source guidance on AI security and privacy threats, controls, and best practices; formerly the OWASP AI Security and Privacy Guide.
+* [au-app-adm-checker](https://github.com/jeremy665/au-app-adm-checker) - Zero-dependency MIT CLI and Node.js ES module for Australian Privacy Act 1988 APP 1.7-1.9 Automated Decision-Making (ADM) disclosure checks, OAIC privacy policy clause drafting, and CSV governance registers.
 
 ### Conferences
 ---
