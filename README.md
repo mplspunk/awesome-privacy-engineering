@@ -388,6 +388,7 @@ ___
 * [awesome-synethetic-data](https://github.com/gretelai/awesome-synthetic-data)
 * [awesome-privacy](https://github.com/Lissy93/awesome-privacy)
 * [awesome-threat-modeling](https://github.com/hysnsec/awesome-threat-modelling)
+* [awesome-privacy-analytics](https://github.com/open-lists/awesome-privacy-analytics)
 
 ### Related GitHub Topics
 ___
