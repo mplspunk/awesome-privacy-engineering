@@ -300,6 +300,7 @@ https://github.com/microsoft/presidio-research/tree/master/presidio_evaluator/da
     * [Part 3: Better Notifications UX and Permissions Requests](https://www.smashingmagazine.com/2019/04/privacy-better-notifications-ux-permission-requests/)
     * [Part 4: Privacy-Aware Design Framework](https://www.smashingmagazine.com/2019/04/privacy-ux-aware-design-framework/)
 * [Lean Privacy Review](http://www.leanprivacyreview.com/#) - Carnegie Mellon University researchers developed a fast, easy method to catch privacy issues early in a system’s development process by gathering feedback from users.
+* [ExtCrate MV3 Permission Audit Catalog](https://extcrate.com/methodology/) - Empirical permission audit of 512 Chrome and Edge Manifest V3 extensions separating host access scope from local vs. cloud data handling, with an open summary JSON dataset and browser-local CRX permission checker.
 
 ### Deceptive Design Patterns
 ---
